@@ -1,3 +1,4 @@
+on: [workflow_dispatch]
 name: Check
 on: [push, pull_request]
 
